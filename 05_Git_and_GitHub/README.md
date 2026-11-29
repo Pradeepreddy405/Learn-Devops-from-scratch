@@ -27,7 +27,7 @@ In simple terms, Git helps answer:
 
 ## 3. Core Concepts of Git
 
-```
+
 
 | Concept | Explanation |
 |---|---|
@@ -38,9 +38,8 @@ In simple terms, Git helps answer:
 | **Collaboration** | Git works with hosting platforms such as GitHub, GitLab, and Bitbucket. |
 | **Rollback** | Git provides ways to inspect, undo, or restore earlier changes. The appropriate command depends on whether changes are committed, staged, or uncommitted. |
 
-## 4. What is a Git Repository?
 
-```
+
 ## 4. What is a Git Repository?
 
 A **Git repository (repo)** is a project directory whose history and
