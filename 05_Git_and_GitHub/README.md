@@ -27,35 +27,37 @@ In simple terms, Git helps answer:
 
 ## 3. Core Concepts of Git
 
-  -----------------------------------------------------------------------
-  Concept                             Explanation
-  ----------------------------------- -----------------------------------
-  Tracks changes                      Changes can be recorded as commits,
-                                      creating a history of the project.
+```
+	-----------------------------------------------------------------------
+	Concept                             Explanation
+	----------------------------------- -----------------------------------
+	Tracks changes                      Changes can be recorded as commits,
+										creating a history of the project.
+	
+	Distributed system                  Each clone contains the
+										repository's history and can
+										support many Git operations without
+										a network connection.
+	
+	Branches                            Developers can work on features or
+										fixes independently of other
+										branches.
+	
+	Merging                             Changes from different branches can
+										be integrated.
+	
+	Collaboration                       Git works with hosting platforms
+										such as GitHub, GitLab, and
+										Bitbucket.
+	
+	Rollback                            Git provides ways to inspect, undo,
+										or restore earlier changes. The
+										appropriate command depends on
+										whether changes are committed,
+										staged, or uncommitted.
+	-----------------------------------------------------------------------
 
-  Distributed system                  Each clone contains the
-                                      repository's history and can
-                                      support many Git operations without
-                                      a network connection.
-
-  Branches                            Developers can work on features or
-                                      fixes independently of other
-                                      branches.
-
-  Merging                             Changes from different branches can
-                                      be integrated.
-
-  Collaboration                       Git works with hosting platforms
-                                      such as GitHub, GitLab, and
-                                      Bitbucket.
-
-  Rollback                            Git provides ways to inspect, undo,
-                                      or restore earlier changes. The
-                                      appropriate command depends on
-                                      whether changes are committed,
-                                      staged, or uncommitted.
-  -----------------------------------------------------------------------
-
+```
 ## 4. What is a Git Repository?
 
 A **Git repository (repo)** is a project directory whose history and
