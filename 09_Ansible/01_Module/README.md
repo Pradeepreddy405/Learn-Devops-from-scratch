@@ -2349,28 +2349,6 @@ Answer these questions without looking at the documentation.
 
 ---
 
-# 27. Module Completion Checklist
-
-Before moving to Module 2, confirm that you can perform the following tasks.
-
-- [ ] Explain configuration management.
-- [ ] Explain Ansible architecture.
-- [ ] Identify control nodes and managed nodes.
-- [ ] Explain agentless automation.
-- [ ] Explain push-based automation.
-- [ ] Understand idempotency.
-- [ ] Compare Ansible with Bash and Terraform.
-- [ ] Install Ansible on a Linux control node.
-- [ ] Verify the Ansible version.
-- [ ] Inspect effective configuration settings.
-- [ ] Configure SSH key-based authentication.
-- [ ] Connect to two managed Linux nodes.
-- [ ] Execute Ansible ad hoc commands.
-- [ ] Configure a project-specific `ansible.cfg`.
-- [ ] Run a basic Ansible playbook.
-- [ ] Troubleshoot SSH connectivity.
-- [ ] Explain privilege escalation.
-- [ ] Document your lab in GitHub.
 
 ## Module 1 Completion Criteria
 
