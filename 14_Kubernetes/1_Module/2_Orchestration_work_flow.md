@@ -35,7 +35,7 @@ Cluster consists of two important components i.e nothing but (Control plane)Mast
 
 			Stores:
 				- Desired state (replicas, images, configs)
-			 	- Actual cluster metadata
+			 	- Actual cluster metadata 
 				- Acts as single source of truth
 	
 			Example:

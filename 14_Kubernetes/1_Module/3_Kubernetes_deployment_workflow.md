@@ -50,7 +50,7 @@
 	Components involved: Scheduler, Kubelet, container runtime (Docker/containerd).
 
 ### Step 6: Pod becomes Ready
-	
+	 
 		Kubernetes monitors pods via readiness/liveness probes (if defined).
 		Once all containers in the pod are running and ready → pod is marked Ready.
 	Components involved: Kubelet, API Server (updates pod status), optionally health probes.
